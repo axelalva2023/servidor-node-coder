@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Producto actualizado",
+    "price": 999,
+    "stock": 10,
+    "category": "Periféricos"
+  },
+  {
+    "id": 3,
+    "title": "Monitor 24 pulgadas",
+    "description": "Full HD 144Hz",
+    "price": 180000,
+    "stock": 3,
+    "category": "Monitores"
+  },
+  {
+    "id": 4,
+    "title": "Auriculares inalámbricos",
+    "price": 32000,
+    "stock": 8
+  }
+]
